@@ -1,0 +1,21 @@
+{
+  "name": "f1-racing-game",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone 3D Formula 1 Racing Game with AI Opponents, Car-to-Car Collision Physics, Persistent Race History, and Live Telemetry",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0"
+  }
+}
